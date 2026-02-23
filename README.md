@@ -1,5 +1,23 @@
-# Vue 3 + Vite
+# 🎡 Lucky Roulette (Ruleta de la Suerte)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+An interactive, customizable lucky roulette built with Vue 3 and Vite. Add or remove options, spin the wheel, and let it make random decisions for you!
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 🚀 Live Demo
+[Check out the live app here!](https://stalwart-pixie-772f75.netlify.app/)
+
+## ✨ Features
+- Add and remove custom options easily.
+- Smooth spinning CSS animations.
+- Dynamic colors for each roulette slice.
+- Simple, intuitive, and responsive UI.
+
+## 🛠️ Built With
+- [Vue 3](https://vuejs.org/) (Composition API)
+- [Vite](https://vitejs.dev/)
+- Vanilla CSS
+
+## 💻 Local Setup
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git)
