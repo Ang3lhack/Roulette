@@ -24,14 +24,13 @@ An interactive, customizable lucky roulette built with Vue 3 and Vite. Add or re
 Navigate to the project folder:
 
 2. Navigate to the project folder:
-   
-cd your-repository-name
-Install dependencies:
+      ```bash
+   cd your-repository-name
 
 3. Install dependencies:
-   
-npm install
-Run the development server:
+   ```bash
+   npm install
 
 4. Run the development server:
-npm run dev
+   ```bash
+   npm run dev
