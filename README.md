@@ -21,3 +21,17 @@ An interactive, customizable lucky roulette built with Vue 3 and Vite. Add or re
 1. Clone the repository:
    ```bash
    git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git)
+Navigate to the project folder:
+
+2. Navigate to the project folder:
+   
+cd your-repository-name
+Install dependencies:
+
+3. Install dependencies:
+   
+npm install
+Run the development server:
+
+4. Run the development server:
+npm run dev
